@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohammad Abdullah Khan - Personal Portfolio</title>
+
+    <!-- External Libraries -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS Configuration -->
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom Styles -->
+    <style>
+        @keyframes bismillah-highlight {
+            0% { text-shadow: 0 0 8px rgba(0, 255, 255, 0.4); }
+            50% { text-shadow: 0 0 25px rgba(0, 255, 255, 0.8); }
+            100% { text-shadow: 0 0 8px rgba(0, 255, 255, 0.4); }
+        }
+        .bismillah-text {
+            animation: bismillah-highlight 5s infinite ease-in-out;
+        }
+        .card-hover-glow:hover {
+            box-shadow: 0 0 25px rgba(34, 211, 238, 0.6); /* Cyan glow */
+            transition: box-shadow 0.3s ease-in-out;
+        }
+        .aesthetic-border {
+            border: 1px solid rgba(34, 211, 238, 0.2); /* Subtle cyan border */
+        }
+        .snowflake {
+            position: absolute;
+            background-color: white;
+            border-radius: 50%;
+            opacity: 0.8;
+            pointer-events: none;
+            animation: snowfall linear infinite;
+        }
+        @keyframes snowfall {
+            0% { transform: translateY(-10vh); opacity: 0; }
+            10% { opacity: 0.8; }
+            100% { transform: translateY(100vh); opacity: 0; }
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-300 font-sans">
+
+    <div id="particles-js" class="fixed top-0 left-0 w-full h-full z-0"></div>
+
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/f/f9/Flag_of_Bangladesh.svg" alt="Flag of Bangladesh" class="absolute top-4 right-4 w-8 h-8 rounded-full shadow-lg">
+
+        <header class="text-center py-16">
+            <div class="flex justify-end items-center mb-8">
+                <button id="theme-toggle" class="p-2 rounded-full bg-gray-800 text-white focus:outline-none">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+            <div data-aos="fade-down" class="mb-12">
+                <h2 class="bismillah-text font-serif text-5xl md:text-6xl text-white">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</h2>
+                <p class="bismillah-text font-serif text-xl text-gray-400 mt-2">In the Name of Allah, the Most Gracious, the Most Merciful.</p>
+            </div>
+            <div class="mt-8" data-aos="fade-up">
+                <h1 class="text-4xl md:text-6xl font-serif font-bold text-cyan-400">Mohammad Abdullah Khan</h1>
+                <p class="text-lg md:text-xl italic text-cyan-400 mt-2"><span id="slogan"></span></p>
+            </div>
+        </header>
+
+        <main class="space-y-16">
+            <section id="about" data-aos="fade-right">
+                <div class="bg-gray-800 p-8 rounded-lg shadow-lg card-hover-glow aesthetic-border">
+                    <h2 class="text-3xl font-bold mb-6 text-cyan-400">👤 About Me</h2>
+                    <p class="mb-4">Hello! I’m Mohammad Abdullah Khan. From the very beginning of my academic journey, I have been passionate about learning new things, exploring technology, and finding creative solutions to problems.</p>
+                    <p class="mb-4">I have a strong interest in technology, programming, and software development, and I enjoy applying my knowledge to solve real-world problems. I am hardworking, goal-oriented, and always eager to learn new skills.</p>
+                    <p>I am originally from Banglabazar, Barisal, and currently living in Daffodil Smart City, Dhaka.</p>
+                </div>
+            </section>
+
+            <section id="education" data-aos="fade-up">
+                <div class="bg-gray-800 p-8 rounded-lg shadow-lg card-hover-glow aesthetic-border">
+                    <h2 class="text-3xl font-bold mb-6 text-cyan-400">🎓 Education</h2>
+                    <p class="mb-2"><strong>Undergraduate:</strong> Computer Science & Engineering at Daffodil International University (DIU)</p>
+                    <p class="mb-2"><strong>Higher Secondary Certificate (HSC):</strong> Barisal Government Brojomohun College (GPA 5.00)</p>
+                    <p><strong>Secondary School Certificate (SSC):</strong> Barisal Zilla School (GPA 4.94)</p>
+                </div>
+            </section>
+
+            <section id="philosophy" data-aos="fade-left">
+                <div class="bg-gray-800 p-8 rounded-lg shadow-lg card-hover-glow aesthetic-border">
+                    <h2 class="text-3xl font-bold mb-6 text-cyan-400">🧭 Philosophy</h2>
+                    <p class="text-xl italic">"Knowledge is not just power—it is responsibility. I strive to build solutions that serve people."</p>
+                </div>
+            </section>
+
+            <section id="vision" data-aos="fade-up">
+                <div class="bg-gray-800 p-8 rounded-lg shadow-lg card-hover-glow aesthetic-border">
+                    <h2 class="text-3xl font-bold mb-6 text-cyan-400">🎯 Career Vision</h2>
+                    <p class="text-lg mb-4">I aspire to become a Network Engineer, working freely and creatively on a large scale. My goal is to become a successful entrepreneur and serve my country through technology and innovation.</p>
+                    <p class="text-lg">I envision leading teams, designing infrastructure, and contributing to the digital backbone of Bangladesh and beyond, creating systems that are efficient, ethical, and inclusive.</p>
+                </div>
+            </section>
+
+            <section id="skills" data-aos="fade-up">
+                <div class="bg-gray-800 p-8 rounded-lg shadow-lg card-hover-glow aesthetic-border">
+                    <h2 class="text-3xl font-bold mb-6 text-cyan-400">💻 Technical Skills & Interests</h2>
+                    <div class="flex flex-wrap justify-center gap-4">
+                        <span class="bg-cyan-500 text-white font-bold py-2 px-4 rounded-full">C & Java</span>
+                        <span class="bg-blue-500 text-white font-bold py-2 px-4 rounded-full">SQL</span>
+                        <span class="bg-cyan-500 text-white font-bold py-2 px-4 rounded-full">UI/UX Design</span>
+                        <span class="bg-blue-500 text-white font-bold py-2 px-4 rounded-full">Project Leadership</span>
+                        <span class="bg-cyan-500 text-white font-bold py-2 px-4 rounded-full">Network Engineering</span>
+                    </div>
+                </div>
+            </section>
+
+            <section id="projects" data-aos="fade-up">
+                <h2 class="text-4xl font-bold text-center mb-12 text-cyan-400">🧠 My Projects</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-gray-800 p-6 rounded-lg shadow-lg card-hover-glow aesthetic-border transform hover:scale-105 transition-transform duration-300">
+                        <h3 class="text-xl font-bold">🎬 Movie Ticket Management System</h3>
+                        <p class="mt-2">A foundational project designed to manage movie ticket bookings efficiently. It focuses on user interface (UI) design and data handling, allowing users to select movies, view available seats, and book tickets seamlessly. This project highlights basic software development and problem-solving skills.</p>
+                    </div>
+                    <div class="bg-gray-800 p-6 rounded-lg shadow-lg card-hover-glow transform hover:scale-105 transition-transform duration-300">
+                        <h3 class="text-xl font-bold">🚌 Bus Counter Ticket Management System</h3>
+                        <p class="mt-2">A C Programming project that optimizes logic for real-time bus ticketing operations. It handles ticket issuance, seat availability, and pricing efficiently, demonstrating algorithmic thinking and practical application of C programming concepts.</p>
+                    </div>
+                    <div class="bg-gray-800 p-6 rounded-lg shadow-lg card-hover-glow transform hover:scale-105 transition-transform duration-300">
+                        <h3 class="text-xl font-bold">🚴 Bicycle Rental System</h3>
+                        <p class="mt-2">A dynamic Java application simulating real-world rental operations. Users can rent, return, and track bicycles, while the system manages inventory and calculates rental costs automatically. This project showcases object-oriented programming and application design skills.</p>
+                    </div>
+                    <div class="bg-gray-800 p-6 rounded-lg shadow-lg card-hover-glow transform hover:scale-105 transition-transform duration-300">
+                        <h3 class="text-xl font-bold">❓ Quiz Management System</h3>
+                        <p class="mt-2">A backend-focused project designed to manage quizzes with structured data storage, question management, and user evaluation. The system allows adding, editing, and evaluating quizzes efficiently, emphasizing logic development and database interaction.</p>
+                    </div>
+                    <div class="bg-gray-800 p-6 rounded-lg shadow-lg card-hover-glow transform hover:scale-105 transition-transform duration-300">
+                        <h3 class="text-xl font-bold">💧 Water Level Indicator</h3>
+                        <p class="mt-2">A hands-on electronics project using sensors and microcontroller integration to monitor water levels. It provides real-time alerts and demonstrates practical knowledge in hardware interfacing and sensor applications.</p>
+                    </div>
+                    <div class="bg-gray-800 p-6 rounded-lg shadow-lg card-hover-glow transform hover:scale-105 transition-transform duration-300">
+                        <h3 class="text-xl font-bold">🔒 Digital Door Lock System</h3>
+                        <p class="mt-2">A security-focused project combining logic gates and basic electronics to create a functional digital locking mechanism. It simulates access control, emphasizing security principles, circuit design, and practical problem-solving skills.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="campus" data-aos="fade-right">
+                <div class="bg-gray-800 p-8 rounded-lg shadow-lg card-hover-glow">
+                    <h2 class="text-3xl font-bold mb-6 text-cyan-400">🏫 Campus Engagement</h2>
+                    <ul class="list-disc list-inside text-lg">
+                        <li>Actively involved in multiple university clubs</li>
+                        <li>Engaged in co-curricular activities</li>
+                        <li>Participate in leadership and team-building initiatives</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="social" data-aos="fade-left">
+                <div class="bg-gray-800 p-8 rounded-lg shadow-lg card-hover-glow">
+                    <h2 class="text-3xl font-bold mb-6 text-cyan-400">❤️ Social Contributions</h2>
+                    <p class="text-lg">I am a regular voluntary blood donor and have been involved in social welfare activities for many years, believing that service to humanity is the highest form of worship.</p>
+                </div>
+            </section>
+
+            <section id="reflections" class="my-12" data-aos="fade-up">
+                <div class="bg-gray-800 p-8 rounded-lg shadow-lg text-center card-hover-glow">
+                    <h2 class="text-3xl font-bold mb-6 text-cyan-400">🌟 Personal Reflections</h2>
+                    <p class="text-xl italic">"I am not just building a career—I am building a legacy. Every line of code I write, every project I lead, and every person I help is part of a larger mission: to empower, to educate, and to elevate."</p>
+                </div>
+            </section>
+
+        </main>
+
+        <footer class="text-center py-16">
+            <div class="flex justify-center space-x-6 mb-4">
+                <a href="https://facebook.com/siyam.khan.7503" class="text-gray-400 hover:text-cyan-400 transition-colors duration-300"><i class="fab fa-facebook fa-2x"></i></a>
+                <a href="https://instagram.com/abdullahal_siyam515" class="text-gray-400 hover:text-cyan-400 transition-colors duration-300"><i class="fab fa-instagram fa-2x"></i></a>
+                <a href="https://x.com/siyamkhanbar515" class="text-gray-400 hover:text-cyan-400 transition-colors duration-300"><i class="fab fa-twitter fa-2x"></i></a>
+                <a href="https://github.com/syam-21" class="text-gray-400 hover:text-cyan-400 transition-colors duration-300"><i class="fab fa-github fa-2x"></i></a>
+                <a href="https://linkedin.com/in/md-abdullah-khan-145005287" class="text-gray-400 hover:text-cyan-400 transition-colors duration-300"><i class="fab fa-linkedin fa-2x"></i></a>
+                <a href="mailto:siyamkhanbar515@gmail.com" class="text-gray-400 hover:text-cyan-400 transition-colors duration-300"><i class="fas fa-envelope fa-2x"></i></a>
+            </div>
+            <p class="text-gray-500">&copy; 2025 Mohammad Abdullah Khan. All Rights Reserved.</p>
+        </footer>
+
+    </div>
+
+    <!-- External Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
